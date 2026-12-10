@@ -37,6 +37,22 @@ yours, and let the terminal host real interfaces.
   have to pay the Swiss Ephemeris tollbooth. Planets within about an arcsecond of NASA/JPL DE440s.
   Pure Python in production today; a Rust core next.
 
+## A private reading stack
+
+Books, handwriting and dictionaries on an e-reader, with no vendor cloud and no cable after the
+first install. Each piece works on its own.
+
+- **[calibre-web-ng](https://github.com/avikalpa/calibre-web-ng)**: a calmer Calibre-Web fork that
+  also syncs KOReader handwriting through the same server. A reader pairs by dropping a file on it.
+- **[kobo-private-stack](https://github.com/avikalpa/kobo-private-stack)**: a Kobo that updates
+  itself from a signed channel when the Wi-Fi comes on, opens SSH from its menu, runs Tailscale only
+  away from home, and runs nothing while the Wi-Fi is off.
+- **[kobo-agent-skill](https://github.com/avikalpa/kobo-agent-skill)**: an agent skill that sets up
+  your Kobo your way, with the traps already mapped, and writes a private maintenance skill for it.
+- **[indic-english-dictionary](https://github.com/avikalpa/indic-english-dictionary)**: an open,
+  offline English dictionary for Bengali and Hindi readers, sense by sense, with word histories.
+  Early: drafting in progress.
+
 ## Terminal and personal tools
 
 - **[thunderbird-cli](https://github.com/avikalpa/thunderbird-cli)** (`tb`): search, read and send
@@ -45,12 +61,8 @@ yours, and let the terminal host real interfaces.
   bundled engine, with the same sessions and sign-in as the desktop app.
 - **[codex-session-tui](https://github.com/avikalpa/codex-session-tui)**: find, move, fork and
   repair Codex conversations after a renamed folder or a new machine.
-- **[kobo-agent-skill](https://github.com/avikalpa/kobo-agent-skill)**: an agent skill that learns
-  your Kobo e-reader and writes you a private maintenance skill for it.
 - **[dav-manager](https://github.com/avikalpa/dav-manager)**: treat a messy CardDAV address book
   like operator data: normalise, bucket, back up, and make stubborn phones re-sync.
-- **[calibre-web-ng](https://github.com/avikalpa/calibre-web-ng)**: my calmer, warmer Calibre-Web
-  fork, with work-level Open Library search.
 - **[codex-litellm](https://github.com/avikalpa/codex-litellm)**: the Codex CLI against any
   LiteLLM-backed model. In maintenance mode.
 - **[runtime-environment-flags](https://github.com/avikalpa/runtime-environment-flags)**: is this
